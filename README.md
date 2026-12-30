@@ -62,7 +62,7 @@ AttendPro/
 4. Log in using the demo credentials provided above.
 5. Explore the different modules of AttendPro.
 
-##🔗 Links
+## 🔗 Links
 
 **github URL:** https://github.com/Vaishnavi-V12/AttendPro
 
