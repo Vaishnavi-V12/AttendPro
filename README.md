@@ -62,6 +62,13 @@ AttendPro/
 4. Log in using the demo credentials provided above.
 5. Explore the different modules of AttendPro.
 
+##🔗 Links
+
+**github URL:** https://github.com/Vaishnavi-V12/AttendPro
+**Live website link:**
+**youtube URL:**
+**Task submission link:**
+
 ## ⚠️ Project Note
 
 This is a frontend-based demonstration project. Student records and attendance data are stored using browser LocalStorage. Parent notifications and authentication are simulated; no backend database or actual notification service is connected.
