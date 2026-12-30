@@ -66,11 +66,11 @@ AttendPro/
 
 **github URL:** https://github.com/Vaishnavi-V12/AttendPro
 
-**Live website link:**[add link]
+**Live website link:** https://attendpro-z02t.netlify.app/
 
 **youtube URL:**[add link]
 
-**Task submission link:**[add link]
+**Task submission link:**  https://www.freeinternships.in/blog/
 
 ## ⚠️ Project Note
 
