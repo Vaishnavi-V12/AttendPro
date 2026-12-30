@@ -65,9 +65,12 @@ AttendPro/
 ##🔗 Links
 
 **github URL:** https://github.com/Vaishnavi-V12/AttendPro
-**Live website link:**
-**youtube URL:**
-**Task submission link:**
+
+**Live website link:**[add link]
+
+**youtube URL:**[add link]
+
+**Task submission link:**[add link]
 
 ## ⚠️ Project Note
 
